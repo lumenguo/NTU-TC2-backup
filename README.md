@@ -10,4 +10,4 @@ Verify the reconstructed archive with:
 
     sha256sum -c SHA256SUMS
 
-Expected archive size: 947,519,488 bytes.
+Expected archive size: 946,036,526 bytes.
